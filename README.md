@@ -311,3 +311,14 @@ Although many planned improvements are now included as working prototype feature
 ## Security and Ethical Notice
 
 This project is for educational, portfolio, and research-prototype purposes. Deepfake image detectors can fail on compressed, edited, low-quality, or out-of-distribution images. Do not use this project as a final forensic authority without proper validation, human review, secure deployment, logging, and model evaluation.
+
+
+## Author
+
+**Nasir Uddin Khan**  
+Frontend Developer | React, TypeScript & Full-Stack Web Application Enthusiast
+
+Designed and developed as a professional frontend portfolio project to demonstrate motion architecture, animation performance, smooth UI interaction, reusable motion components, and accessibility-aware frontend patterns.
+
+- GitHub: [nasir050298](https://github.com/nasir050298)
+- Email: nasiruddin.yzu2018@gmail.com
