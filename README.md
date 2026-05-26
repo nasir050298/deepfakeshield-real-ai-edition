@@ -318,7 +318,5 @@ This project is for educational, portfolio, and research-prototype purposes. Dee
 **Nasir Uddin Khan**  
 Frontend Developer | React, TypeScript & Full-Stack Web Application Enthusiast
 
-Designed and developed as a professional frontend portfolio project to demonstrate motion architecture, animation performance, smooth UI interaction, reusable motion components, and accessibility-aware frontend patterns.
-
 - GitHub: [nasir050298](https://github.com/nasir050298)
 - Email: nasiruddin.yzu2018@gmail.com
